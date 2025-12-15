@@ -1,0 +1,5 @@
+
+Hyödyllisiä git käskyjä:
+--git init
+--git status
+--git clone
